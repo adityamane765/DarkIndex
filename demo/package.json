@@ -1,0 +1,26 @@
+{
+  "name": "starkstealth-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@starknet-react/chains": "^3.0.0",
+    "@starknet-react/core": "^3.3.0",
+    "get-starknet-core": "^4.0.0",
+    "next": "14.2.5",
+    "react": "^18",
+    "react-dom": "^18",
+    "starknet": "^6.11.0",
+    "starkstealth": "file:../sdk"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}

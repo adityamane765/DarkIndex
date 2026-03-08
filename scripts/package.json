@@ -1,0 +1,16 @@
+{
+  "name": "starkstealth-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "deploy": "ts-node deploy.ts"
+  },
+  "dependencies": {
+    "starknet": "^9.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

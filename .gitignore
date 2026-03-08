@@ -1,0 +1,6 @@
+contracts/node_modules/
+sdk/node_modules/
+demo/node_modules/
+demo/.next/
+scripts/node_modules/
+msc/
